@@ -4,6 +4,8 @@
 "rootDir": "./",
 "module": "CommonJS",
 "target": "ES2019",
-"esModuleInterop": true
-}
+"esModuleInterop": true,
+"moduleDetection": "force"
+},
+"exclude": ["node_modules", "dist", "cli.ts"]
 }

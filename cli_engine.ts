@@ -1,21 +1,26 @@
-const {Command} = require('commander')
+const { Command } = require('commander')
 
-class ClI_engine{
-    program;
-    constructor(){
+class CLI_engine {
+    program: any;
+
+    constructor() {
         this.program = new Command()
+        this.program
+            .name('mycli')
+            .description('A feature-rich command-line tool with 10 commands and 2 API integrations')
+            .version('1.0.0')
     }
-    
 
-    registerCommand(commands){
+    registerCommand(commands: any[]) {
         commands.forEach((commandClass) => {
             const commandInstance = new commandClass(this.program)
             commandInstance.register()
-        });
+        })
     }
 
-    run(){
+    run() {
         this.program.parse()
     }
 }
-module.exports = ClI_engine;
+
+module.exports = CLI_engine

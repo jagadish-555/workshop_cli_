@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "build": "tsc && sed -i '' '1s|^|#!/usr/bin/env node\\n|' dist/init_cli.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -23,6 +24,6 @@
     "typescript": "^5.9.3"
   },
   "bin": {
-    "mycli": "./dist/cli.js"
+    "mycli": "./dist/init_cli.js"
   }
 }
